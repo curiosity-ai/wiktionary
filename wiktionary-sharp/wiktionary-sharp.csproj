@@ -19,7 +19,7 @@
 
   <ItemGroup>
     <PackageReference Include="RocksDB" Version="7.1.2.28620" />
-    <PackageReference Include="MessagePack" Version="2.3.85" />
+    <PackageReference Include="MessagePack" Version="2.5.187" />
   </ItemGroup>
   
   <ItemGroup>
